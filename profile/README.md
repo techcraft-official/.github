@@ -26,6 +26,11 @@ Nền tảng giáo dục kỹ thuật phần mềm dành cho Software Engineer m
 3. Khi gặp bài toán thiết kế hoặc sự cố cụ thể, mở [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized), [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) hoặc [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook).
 4. Muốn nắm vững tầng lưu trữ dữ liệu, đi trọn `6` mô-đun của [`database-internals`](https://github.com/techcraft-official/database-internals).
 
+## Thư viện 101 Repo Tuyển Chọn (English · Global Directory)
+
+- **[`awesome-engineering`](https://github.com/techcraft-official/awesome-engineering)** — Danh bạ **`101` repository đáng đọc nhất** về System Design, Database Internals, Backend/API Security, SRE, DevOps/K8s, Clean Code, CS & AI Engineering — luôn chỉ rõ **Start Here** và **tình huống Production**.
+- **Web tra cứu tương tác (GitHub Pages · hỗ trợ `EN | VI`):** [techcraft-official.github.io/awesome-engineering](https://techcraft-official.github.io/awesome-engineering/)
+
 ## Cách học sâu hơn cùng TechCraft (Từ GitHub → Dev Insider & Udemy)
 
 | Tầng học tập | Bạn nhận được gì | Điểm bắt đầu |
