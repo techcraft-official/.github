@@ -8,7 +8,7 @@ Nền tảng giáo dục kỹ thuật phần mềm dành cho Software Engineer m
 - `Production > Theory`
 - `Long-term Thinking > Short-term Trends`
 
-**[TechCraft Web Hub (techcraft-official.github.io)](https://techcraft-official.github.io/?lang=vi)** · **[Danh bạ 101 Repo (Awesome Engineering)](https://techcraft-official.github.io/awesome-engineering/?lang=vi)** · **[Dev Insider (Miễn phí P01–P05)](https://dub.sh/cta-insider)**
+**[TechCraft Web Hub (techcraft-official.github.io)](https://techcraft-official.github.io/?lang=vi)** · **[Danh bạ 101 Repo (Awesome Engineering)](https://techcraft-official.github.io/awesome-engineering/?lang=vi)** · **[Dev Insider (Miễn phí P01–P05)](https://dub.sh/cta-insider)** · **[Khóa học Udemy (Đang có ưu đãi)](https://techcraft-official.github.io/?lang=vi#udemy)**
 
 ## Bộ 6 Repository Cốt Lõi
 
@@ -38,8 +38,8 @@ Nền tảng giáo dục kỹ thuật phần mềm dành cho Software Engineer m
 | Tầng học tập | Bạn nhận được gì | Điểm bắt đầu |
 |---|---|---|
 | **GitHub (Miễn phí · đang xem)** | Bản đồ lộ trình, sơ đồ kiến trúc tổng quan, cheat sheet & khung playbook chẩn đoán nhanh | 6 repository được ghim bên trên |
-| **TechCraft Dev Insider (Patreon)** | Chuỗi bài chuyên sâu `20–41` phần/series kèm sơ đồ, Audio/Video và bài thực hành Production có lời giải đối chiếu *(nhiều series mở đọc thử miễn phí `P01–P05`)* | [Trang chủ Dev Insider](https://dub.sh/cta-insider) · [Backend Internals](https://dub.sh/cta-insider) · [Database Internals](https://dub.sh/cta-insider) · [Production DB Design](https://dub.sh/cta-insider) · [Database Optimization](https://dub.sh/cta-insider) · [Data Architecture](https://dub.sh/cta-insider) · [Event Sourcing & CQRS](https://dub.sh/cta-insider) |
-| **Khóa học Video trên Udemy** | Lộ trình video đóng gói trọn bộ từ nền tảng tới quyết định Production thực tế *(có xem trước miễn phí ở các bài đầu)* | [Backend Engineering](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) |
+| **TechCraft Dev Insider (Patreon)** | Chuỗi bài chuyên sâu `20–41` phần/series kèm sơ đồ, Audio/Video và bài thực hành Production có lời giải đối chiếu *(nhiều series mở đọc thử miễn phí `P01–P05`)* | [Trang chủ Dev Insider](https://dub.sh/cta-insider) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Production DB Design](https://www.patreon.com/collection/2489303) · [Database Optimization](https://www.patreon.com/collection/2555584) · [Data Architecture](https://www.patreon.com/collection/2451327) · [Event Sourcing & CQRS](https://www.patreon.com/collection/2388709) |
+| **Khóa học Video trên Udemy *(cả 3 khóa đang có ưu đãi)*** | Lộ trình video đóng gói trọn bộ từ nền tảng tới quyết định Production thực tế *(có xem trước miễn phí ở các bài đầu)* | [Backend Engineering](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) |
 
 ## Kết nối hệ sinh thái TechCraft (8 kênh chính thức)
 
