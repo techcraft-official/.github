@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/techcraft-org-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/techcraft-org-banner-light.svg" />
+  <img alt="TechCraft — Engineering Education Platform" src="./assets/techcraft-org-banner-dark.svg" width="100%" />
+</picture>
+
 # TechCraft — Engineering Education Platform
 
 Nền tảng giáo dục kỹ thuật phần mềm dành cho Software Engineer muốn hiểu **bản chất bên dưới**, **trade-off thực tế** và cách xử lý bài toán **Production** một cách có căn cứ.
@@ -34,6 +40,12 @@ Nền tảng giáo dục kỹ thuật phần mềm dành cho Software Engineer m
 - **Web tra cứu tương tác (GitHub Pages · hỗ trợ `EN | VI`):** [techcraft-official.github.io/awesome-engineering](https://techcraft-official.github.io/awesome-engineering/?lang=vi)
 
 ## Cách học sâu hơn cùng TechCraft (Từ GitHub → Dev Insider & Udemy)
+
+```mermaid
+flowchart LR
+  GH["GitHub Open-Source (Miễn phí - 6 Core + 101 Awesome)"] --> DI["TechCraft Dev Insider (Patreon - Mở đọc thử P01-P05)"]
+  DI --> UD["Khóa học Video trên Udemy (3 lộ trình - Đang ưu đãi)"]
+```
 
 | Tầng học tập | Bạn nhận được gì | Điểm bắt đầu |
 |---|---|---|
