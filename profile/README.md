@@ -49,7 +49,7 @@ Một dịch vụ rút gọn URL lưu kết quả trong Redis một giờ. Chủ
 
 ### Cộng đồng TechCraft
 
-[Engineering Hub](https://techcraft-official.github.io/?lang=vi) · [YouTube](https://www.youtube.com/@TechCraftOfficial?source=github) · [Facebook](https://www.facebook.com/techcraft.official?source=github) · [TikTok](https://www.tiktok.com/@techcraft.official) · [Instagram](https://www.instagram.com/techcraft7.official/) · [Threads](https://www.threads.com/@techcraft7.official) · [LinkedIn](https://www.linkedin.com/company/techcraft-vn/)
+[Engineering Hub](https://techcraft-official.github.io/?lang=vi) · [YouTube](https://www.youtube.com/@TechCraftOfficial?source=github) · [Facebook](https://www.facebook.com/techcraft.official?source=github) · [TikTok](https://www.tiktok.com/@techcraft.official) · [Instagram](https://www.instagram.com/techcraft7.official/) · [Threads](https://www.threads.com/@techcraft7.official) · [LinkedIn](https://www.linkedin.com/in/techcraft-vn/)
 
 <details>
 <summary>Nguyên tắc biên tập</summary>
