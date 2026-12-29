@@ -8,7 +8,7 @@
 
 Tìm điểm bắt đầu trong một repo, phân tích sự cố hệ thống hoặc học theo một lộ trình có bài thực hành.
 
-- **[101 repo miễn phí](https://techcraft-official.github.io/awesome-engineering/?lang=vi)** · Mỗi repo có gợi ý đọc và một tình huống thực tế.
+- **[101 bài tập miễn phí](https://techcraft-official.github.io/awesome-engineering/?lang=vi&utm_source=github)** · 18 lộ trình, mỗi bài đi từ tài liệu gốc tới một tình huống thực tế.
 - **[Dev Insider trên Patreon](https://techcraft-official.github.io/?lang=vi#dev-insider)** · Chọn series để đọc thử P01–P05 ở các chủ đề có mở miễn phí.
 - **[3 khóa video trên Udemy](https://techcraft-official.github.io/?lang=vi#udemy)** · Xem giáo trình Backend và Database bằng tiếng Việt.
 
@@ -16,7 +16,7 @@ Tìm điểm bắt đầu trong một repo, phân tích sự cố hệ thống h
 
 Một dịch vụ rút gọn URL lưu kết quả trong Redis một giờ. Chủ link vừa khóa nó. Bạn có 10 giây để mọi máy chủ ngừng chuyển hướng. Bạn sẽ thay đổi điều gì?
 
-[Đọc tình huống và mở bài thiết kế Pastebin](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/)
+[Tự giải rồi xem gợi ý và lỗi dễ mắc](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 ### 6 bộ tài liệu miễn phí bằng tiếng Việt
 
