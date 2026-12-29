@@ -4,19 +4,15 @@
   <img alt="TechCraft — Engineering Education Platform" src="./assets/techcraft-org-banner-dark.svg" width="100%" />
 </picture>
 
-## Bạn muốn học gì hôm nay?
+## Bạn có 5 phút? Thử giải một sự cố
 
-Tìm điểm bắt đầu trong một repo, phân tích sự cố hệ thống hoặc học theo một lộ trình có bài thực hành.
+- [API timeout dù CPU database chỉ 20–40%. Đo gì trước?](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/01-api-timeout-low-db-cpu.md)
+- [Đã xóa nửa bảng PostgreSQL, vì sao ổ đĩa vẫn đầy?](https://github.com/techcraft-official/database-internals/blob/main/02-mvcc-and-autovacuum/README.md)
+- [Link được cache một giờ. Làm sao khóa trong 10 giây?](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
-- **[101 bài tập miễn phí](https://techcraft-official.github.io/awesome-engineering/?lang=vi&utm_source=github)** · 18 lộ trình, mỗi bài đi từ tài liệu gốc tới một tình huống thực tế.
-- **[Dev Insider trên Patreon](https://techcraft-official.github.io/?lang=vi#dev-insider)** · Chọn series để đọc thử P01–P05 ở các chủ đề có mở miễn phí.
-- **[3 khóa video trên Udemy](https://techcraft-official.github.io/?lang=vi#udemy)** · Xem giáo trình Backend và Database bằng tiếng Việt.
+**[Tìm trong 101 bài tập](https://techcraft-official.github.io/awesome-engineering/vi/?utm_source=github)** · **[Chọn một trong 18 lộ trình](https://techcraft-official.github.io/awesome-engineering/topics/vi/?utm_source=github)**
 
-### Thử giải một bài toán trong 5 phút
-
-Một dịch vụ rút gọn URL lưu kết quả trong Redis một giờ. Chủ link vừa khóa nó. Bạn có 10 giây để mọi máy chủ ngừng chuyển hướng. Bạn sẽ thay đổi điều gì?
-
-[Tự giải rồi xem gợi ý và lỗi dễ mắc](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+**[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
 
 ### 6 bộ tài liệu miễn phí bằng tiếng Việt
 
@@ -53,6 +49,10 @@ Một dịch vụ rút gọn URL lưu kết quả trong Redis một giờ. Chủ
 
 <details>
 <summary>Nguyên tắc biên tập</summary>
+
+TechCraft chọn dự án có mã nguồn hoặc tài liệu để đối chiếu. Mỗi bài chỉ ra nơi bắt đầu, đặt một ràng buộc thực tế và giải thích cách kiểm chứng. Các mô phỏng sử dụng dữ liệu minh họa.
+
+[Góp ý bài học](https://github.com/techcraft-official/awesome-engineering/blob/main/CONTRIBUTING.md) · [Lịch sử cập nhật](https://github.com/techcraft-official/awesome-engineering/commits/main/)
 
 - Truth &gt; Virality
 - Understanding &gt; Memorization
