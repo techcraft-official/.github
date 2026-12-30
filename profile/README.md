@@ -10,7 +10,7 @@
 - [Đã xóa nửa bảng PostgreSQL, vì sao ổ đĩa vẫn đầy?](https://github.com/techcraft-official/database-internals/blob/main/02-mvcc-and-autovacuum/README.md)
 - [Link được cache một giờ. Làm sao khóa trong 10 giây?](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
-**[Tìm trong 101 bài tập](https://techcraft-official.github.io/awesome-engineering/vi/?utm_source=github)** · **[Chọn một trong 18 lộ trình](https://techcraft-official.github.io/awesome-engineering/topics/vi/?utm_source=github)**
+**[Tìm trong 101 bài tập](https://techcraft-official.github.io/awesome-engineering/vi/?utm_source=github)** · **[Học theo lộ trình →](https://techcraft-official.github.io/awesome-engineering/topics/vi/?utm_source=github)**
 
 **[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
 
