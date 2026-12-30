@@ -6,13 +6,15 @@
 
 ## Bạn có 5 phút? Thử giải một sự cố
 
-- [API timeout dù CPU database chỉ 20–40%. Đo gì trước?](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/01-api-timeout-low-db-cpu.md)
-- [Đã xóa nửa bảng PostgreSQL, vì sao ổ đĩa vẫn đầy?](https://github.com/techcraft-official/database-internals/blob/main/02-mvcc-and-autovacuum/README.md)
-- [Link được cache một giờ. Làm sao khóa trong 10 giây?](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+- [Đọc playbook · API timeout dù CPU database chỉ 20–40%. Đo gì trước?](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/01-api-timeout-low-db-cpu.md)
+- [Xem ví dụ · Đã xóa nửa bảng PostgreSQL, vì sao ổ đĩa vẫn đầy?](https://github.com/techcraft-official/database-internals/blob/main/02-mvcc-and-autovacuum/README.md)
+- [Thử kéo TTL · Khóa link đã cache trong 10 giây](https://techcraft-official.github.io/playgrounds/cache/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 **[Tìm trong 101 bài tập](https://techcraft-official.github.io/awesome-engineering/vi/?utm_source=github)** · **[Học theo lộ trình →](https://techcraft-official.github.io/awesome-engineering/topics/vi/?utm_source=github)**
 
 **[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
+
+**English** · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
 
 ### 6 bộ tài liệu miễn phí bằng tiếng Việt
 
