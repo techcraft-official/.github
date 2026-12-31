@@ -12,9 +12,11 @@
 
 **[Tìm trong 101 bài tập](https://techcraft-official.github.io/awesome-engineering/vi/?utm_source=github)** · **[Học theo lộ trình →](https://techcraft-official.github.io/awesome-engineering/topics/vi/?utm_source=github)**
 
-**[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
+### Engineering Playgrounds
 
-**English** · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
+**[Thử 10 bài tương tác](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Kéo thanh điều chỉnh để thử khóa link trong 10 giây, xử lý hàng đợi hoặc ngăn trừ tiền hai lần.
+
+**English** · [Explore 10 interactive challenges](https://techcraft-official.github.io/en/?utm_source=github#labs) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
 
 [Dev Insider · 18 collections (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
 
