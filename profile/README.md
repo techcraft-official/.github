@@ -14,7 +14,7 @@
 
 **[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
 
-**English** · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
+**English** · [Payment System Design on Udemy](https://dub.sh/payment-udemy-en) · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
 
 ### 6 bộ tài liệu miễn phí bằng tiếng Việt
 
@@ -44,6 +44,7 @@
 - [Backend Engineering](https://dub.sh/backend-udemy)
 - [Database Internals](https://dub.sh/database-udemy)
 - [Production Database Design](https://dub.sh/db-design-udemy)
+- [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 
 ### Cộng đồng TechCraft
 
