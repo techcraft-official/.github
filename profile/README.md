@@ -14,7 +14,15 @@
 
 **[Engineering Playgrounds](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Tự điều chỉnh TTL, số kết nối và thời gian retry để xem khi nào hệ thống vượt giới hạn.
 
-**English** · [Payment System Design on Udemy](https://dub.sh/payment-udemy-en) · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
+**English** · [Try a 5-minute challenge](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
+
+[Dev Insider · 18 collections (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
+
+### TechCraft biên soạn những gì?
+
+TechCraft chọn tài liệu nguồn và viết bài tập Backend, Database, System Design. Mỗi bài có điểm bắt đầu, tình huống thực tế và cách kiểm tra giả định.
+
+[Phương pháp và 7 mẫu thực hành miễn phí](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.md) · [How we review resources and 7 free templates](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.en.md)
 
 ### 6 bộ tài liệu miễn phí bằng tiếng Việt
 
@@ -33,7 +41,9 @@
 
 ### Học theo hình thức phù hợp
 
-**Đọc và thực hành trên Dev Insider**
+**Đọc và thực hành trên Dev Insider · 6 bộ nổi bật**
+
+[Đọc miễn phí bài đầu về HTTP](https://www.patreon.com/posts/155821288?collection=2114789) · [Khám phá 18 bộ theo chủ đề](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=org-profile#dev-insider)
 
 - [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129)
 - [Tối ưu Database](https://www.patreon.com/collection/2555584) · [Production Database Design](https://www.patreon.com/collection/2489303)
