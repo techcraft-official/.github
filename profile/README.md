@@ -20,11 +20,15 @@
 
 **English** · [Explore 10 interactive challenges](https://techcraft-official.github.io/en/?utm_source=github#labs) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
 
-[Dev Insider · 18 collections (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
+[Dev Insider · 18 topics (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
 
 ### Từ sự cố đến cách kiểm tra · From incident to diagnosis
 
-[Chọn 1 trong 4 tình huống](https://techcraft-official.github.io/vi/?utm_source=github#paths) · [Explore four cases](https://techcraft-official.github.io/en/?utm_source=github#paths)
+[Đơn Pending · Thử webhook](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases) · [Replay a payment webhook](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases)
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md) · Cache stampede · 8 → 1 lượt đọc nguồn trong mô hình thử nghiệm / origin reads in the simulation.
+
+[Chọn một tình huống](https://techcraft-official.github.io/vi/?utm_source=github#paths) · [Explore the cases](https://techcraft-official.github.io/en/?utm_source=github#paths)
 
 ### TechCraft biên soạn những gì?
 
@@ -55,7 +59,7 @@ TechCraft chọn tài liệu nguồn và viết bài tập Backend, Database, Sy
 
 **Đọc và thực hành trên Dev Insider · 6 bộ nổi bật**
 
-[Đọc miễn phí bài đầu về HTTP](https://www.patreon.com/posts/155821288?collection=2114789) · [Khám phá 18 bộ theo chủ đề](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=org-profile#dev-insider)
+[Đọc miễn phí bài đầu về HTTP](https://www.patreon.com/posts/155821288?collection=2114789) · [Khám phá 18 chủ đề](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=org-profile#dev-insider)
 
 - [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129)
 - [Tối ưu Database](https://www.patreon.com/collection/2555584) · [Production Database Design](https://www.patreon.com/collection/2489303)
