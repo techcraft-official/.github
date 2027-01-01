@@ -6,6 +6,8 @@
 
 ## Bạn có 5 phút? Thử giải một sự cố
 
+[Cách TechCraft kiểm tra nguồn](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.md) · [How we review sources](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.en.md)
+
 - [Đọc playbook · API timeout dù CPU database chỉ 20–40%. Đo gì trước?](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/01-api-timeout-low-db-cpu.md)
 - [Xem ví dụ · Đã xóa nửa bảng PostgreSQL, vì sao ổ đĩa vẫn đầy?](https://github.com/techcraft-official/database-internals/blob/main/02-mvcc-and-autovacuum/README.md)
 - [Thử kéo TTL · Khóa link đã cache trong 10 giây](https://techcraft-official.github.io/playgrounds/cache/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
