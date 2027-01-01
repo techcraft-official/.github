@@ -20,9 +20,17 @@
 
 [Dev Insider · 18 collections (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
 
+### Từ sự cố đến cách kiểm tra · From incident to diagnosis
+
+[Chọn 1 trong 4 tình huống](https://techcraft-official.github.io/vi/?utm_source=github#paths) · [Explore four cases](https://techcraft-official.github.io/en/?utm_source=github#paths)
+
 ### TechCraft biên soạn những gì?
 
 TechCraft chọn tài liệu nguồn và viết bài tập Backend, Database, System Design. Mỗi bài có điểm bắt đầu, tình huống thực tế và cách kiểm tra giả định.
+
+**101 bài thực hành · 18 lộ trình · 10 mô phỏng · 7 mẫu miễn phí**
+
+*Each guide links to the source project and explains how to test a technical assumption. Simulations use illustrative data.*
 
 [Phương pháp và 7 mẫu thực hành miễn phí](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.md) · [How we review resources and 7 free templates](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.en.md)
 
