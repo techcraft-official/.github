@@ -1,10 +1,12 @@
+## Bạn có 5 phút? Thử giải một sự cố
+
+[Đơn 104 lặp ở hai trang. Thử chèn đơn 107 →](https://techcraft-official.github.io/playgrounds/pagination/vi/?utm_source=github) · [Try in English](https://techcraft-official.github.io/playgrounds/pagination/en/?utm_source=github)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/techcraft-org-banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/techcraft-org-banner-light.svg" />
   <img alt="TechCraft — Engineering Education Platform" src="./assets/techcraft-org-banner-dark.svg" width="100%" />
 </picture>
-
-## Bạn có 5 phút? Thử giải một sự cố
 
 [Cách TechCraft kiểm tra nguồn](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.md) · [How we review sources](https://github.com/techcraft-official/awesome-engineering/blob/main/REVIEW.en.md)
 
@@ -16,9 +18,9 @@
 
 ### Engineering Playgrounds
 
-**[Thử 10 bài tương tác](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Kéo thanh điều chỉnh để thử khóa link trong 10 giây, xử lý hàng đợi hoặc ngăn trừ tiền hai lần.
+**[Thử 13 bài tương tác](https://techcraft-official.github.io/vi/?utm_source=github#labs)** · Kéo thanh điều chỉnh để thử khóa link trong 10 giây, xử lý hàng đợi hoặc ngăn trừ tiền hai lần.
 
-**English** · [Explore 10 interactive challenges](https://techcraft-official.github.io/en/?utm_source=github#labs) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
+**English** · [Explore 13 interactive challenges](https://techcraft-official.github.io/en/?utm_source=github#labs) · [101 guides](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github) · [Learning paths](https://techcraft-official.github.io/awesome-engineering/topics/?utm_source=github)
 
 [Dev Insider · 18 topics (VI)](https://techcraft-official.github.io/en/?utm_source=github#dev-insider) · [Payment System Design on Udemy (EN)](https://dub.sh/payment-udemy-en)
 
@@ -34,7 +36,7 @@
 
 TechCraft chọn tài liệu nguồn và viết bài tập Backend, Database, System Design. Mỗi bài có điểm bắt đầu, tình huống thực tế và cách kiểm tra giả định.
 
-**101 bài thực hành · 18 lộ trình · 10 mô phỏng · 7 mẫu miễn phí**
+**101 bài thực hành · 18 lộ trình · 13 mô phỏng · 7 mẫu miễn phí**
 
 *Each guide links to the source project and explains how to test a technical assumption. Simulations use illustrative data.*
 
